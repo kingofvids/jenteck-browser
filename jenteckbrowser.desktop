@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Jenteck Browser
+Comment=Lightweight PyQt6 Web Browser with Adblocking and Bookmarks
+Exec=jenteckbrowser
+Icon=internet-web-browser
+Categories=Network;WebBrowser;
+Terminal=true
+StartupWMClass=jenteckbrowser
